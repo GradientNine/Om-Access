@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- the platform's own light theme, no support library. white, the website's orange for the few system bits
+         (text selection handles), and never darkened by a phone's "force dark" setting: the design is white -->
+    <style name="Om" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:colorAccent">#FFF2651C</item>
+        <item name="android:colorControlActivated">#FFF2651C</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <!-- the navigation bar is black, its buttons light, in light and dark alike -->
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+</resources>

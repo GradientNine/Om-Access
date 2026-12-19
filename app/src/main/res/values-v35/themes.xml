@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- as values/themes.xml, and on Android 15 the window keeps the colour it gives the navigation bar (black):
+         Android 15 would otherwise leave that bar see-through, and some phones then tint it themselves. the app
+         still draws behind the bars itself (MainActivity.edgeToEdge) -->
+    <style name="Om" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:colorAccent">#FFF2651C</item>
+        <item name="android:colorControlActivated">#FFF2651C</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>
